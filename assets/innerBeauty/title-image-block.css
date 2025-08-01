@@ -1,0 +1,38 @@
+.title-image-block {
+    height: 100vh;
+    color: #E8132D;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.title-image-block h3 {
+    font-size: 100px;
+    text-transform: uppercase;
+    max-width: 810px;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+.title-image-block img {
+    width: 30%;
+    min-width: 195px;
+}
+@media(max-width:1640px){
+    .title-image-block h3{
+        font-size: 70px;
+        max-width: 550px;
+    }
+}
+@media(max-width:1240px){
+    .title-image-block h3{
+        font-size: 60px;
+        max-width: 500px;
+    }
+}
+@media(max-width:768px){
+    .title-image-block h3 {
+        max-width: 340px;
+    }
+}

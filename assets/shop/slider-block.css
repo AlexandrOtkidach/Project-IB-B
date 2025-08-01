@@ -1,0 +1,83 @@
+.slider-product{
+    padding: 10px;
+    margin-bottom: 160px;
+}
+.title-block.title-block-position-1 {
+    left: 25%;
+}
+.title-block.title-block-position-3 {
+    left: 76%;
+}
+.title-block {
+    position: absolute;
+    top: 0;
+    z-index: 2;
+    width: 24%;
+    background: #ffefef;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+    font-size: 100px;
+    color: #e8132d;
+    font-family: 'Fjalla One', serif;
+    padding-bottom: 80px;
+    line-height: .8;
+}
+
+.swiper-button-prev {
+    display:none;
+}
+.swiper-button-next {
+    display:none;
+}
+.arrow-block {
+    display: flex;
+    gap: 8px;
+    padding: 5px 15px;
+    margin-left: auto;
+    border: 1px solid;
+}
+
+.arrow-block>* {
+    cursor: pointer;
+    padding: 5px;
+}
+@media(max-width:1640px){
+    .title-block{
+        font-size: 65px;
+    }
+    .arrow-block{
+        padding: 2px 5px;
+        gap: 4px;
+    }
+    .arrow-block svg{
+        width: 19px;
+    }
+    .slider-product{
+        margin-bottom: 100px;
+    }
+}
+@media(max-width:1240px){
+    .title-block{
+        font-size: 50px;
+        padding-bottom: 70px;
+    }
+    .slider-product{
+        margin-bottom: 60px;
+    }
+}
+@media(max-width:768px){
+    .slider-product{
+        margin-bottom: 20px;
+        padding: 0;
+    }
+    .title-block {
+    position: unset;
+    font-size: 0;
+    width: 100%;
+}
+
+.arrow-block {
+    margin: auto;
+}
+}

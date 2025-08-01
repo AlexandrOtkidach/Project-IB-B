@@ -1,0 +1,41 @@
+.marquee-wrapper {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  background: #ffefef;
+  color: #e8132d;
+  font-size: 60px;
+  font-weight: bold;
+  padding: 30px 0;
+  position: relative;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+.marquee-wrapper.red-block {
+  background: #e8132d;
+  color: #ffefef;
+}
+.marquee-text {
+  font-family: 'Fjalla One', serif;
+  display: inline-block;
+  white-space: nowrap;
+  will-change: transform;
+}
+@media (max-width: 1640px) {
+  .marquee-wrapper {
+    font-size: 40px;
+    padding: 20px 0;
+  }
+}
+@media (max-width: 1240px) {
+  .marquee-wrapper {
+    font-size: 30px;
+    padding: 20px 0;
+  }
+}
+@media (max-width: 768px) {
+  .marquee-wrapper {
+    font-size: 25px;
+    padding: 15px 0;
+  }
+}

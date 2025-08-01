@@ -1,0 +1,863 @@
+[
+  {
+    "id": "1",
+    "name": "Duo Powder",
+    "price": "28.40",
+    "imageCard": "/product/product-1.webp",
+    "image": "/product/product-1.webp",
+    "category": "brows",
+    "link": "FeNJ7C0EwfT3",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "2",
+    "name": "Brow Serum",
+    "price": "50.90",
+    "imageCard": "/product/product-2.webp",
+    "image": "/product/product-image-info.webp",
+    "category": "brows",
+    "link": "ugN2l8ofa1pJ",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "3.5",
+    "volume" : "40 ml",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "3",
+    "name": "Brow Gel Dark Brown",
+    "price": "24.70",
+    "imageCard": "/product/product-3.webp",
+    "image": "/product/product-3.webp",
+    "category": "brows",
+    "link": "lGklXCIndUT5",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.6",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "4",
+    "name": "Duo Powder",
+    "price": "28.40",
+    "imageCard": "/product/product-1.webp",
+    "image": "/product/product-1.webp",
+    "category": "brows",
+    "link": "pnQ9x5SIR8Eg",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "5",
+    "name": "LASH SERUM",
+    "price": "50.90",
+    "imageCard": "/product/product-4.webp",
+    "image": "/product/product-4.webp",
+    "category": "lash",
+    "link": "uyk5BKYHeh4j",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "6",
+    "name": "LASH SERUM",
+    "price": "50.90",
+    "imageCard": "/product/product-5.webp",
+    "image": "/product/product-5.webp",
+    "category": "lash",
+    "link": "T024L3w4aCWL",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "7",
+    "name": "INGEbrows Spoolie",
+    "price": "15.10",
+    "imageCard": "/product/product-6.webp",
+    "image": "/product/product-6.webp",
+    "category": "lash",
+    "link": "QPwZiqRsuDwP",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "8",
+    "name": "LASH SERUM",
+    "price": "50.90",
+    "imageCard": "/product/product-4.webp",
+    "image": "/product/product-4.webp",
+    "category": "lash",
+    "link": "TGdVCtTw4abU",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "9",
+    "name": "PINCET (TWEEZER)",
+    "price": "29.95",
+    "imageCard": "/product/product-7.webp",
+    "image": "/product/product-7.webp",
+    "category": "other",
+    "link": "T56w2LkPzJvc",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "10",
+    "name": "INGEBROWS TAS",
+    "price": "12.50",
+    "imageCard": "/product/product-8.webp",
+    "image": "/product/product-8.webp",
+    "category": "other",
+    "link": "A9M8tFHXGDPd",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "11",
+    "name": "WENKBRAUW SCHAARTJE",
+    "price": "37.75",
+    "imageCard": "/product/product-9.webp",
+    "image": "/product/product-9.webp",
+    "category": "other",
+    "link": "z1D8S4rgzchG",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "12",
+    "name": "PINCET (TWEEZER)",
+    "price": "29.95",
+    "imageCard": "/product/product-7.webp",
+    "image": "/product/product-7.webp",
+    "category": "other",
+    "link": "XuIBqKk9izd9",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "13",
+    "name": "Brow Serum",
+    "price": "50.90",
+    "imageCard": "/product/product-2.webp",
+    "image": "/product/product-2.webp",
+    "category": "brows",
+    "link": "5FG97pVgDO7s",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "14",
+    "name": "Brow Gel Dark Brown",
+    "price": "24.70",
+    "imageCard": "/product/product-3.webp",
+    "image": "/product/product-3.webp",
+    "category": "brows",
+    "link": "IxBQsN4ktX4Y",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "15",
+    "name": "LASH SERUM",
+    "price": "50.90",
+    "imageCard": "/product/product-5.webp",
+    "image": "/product/product-5.webp",
+    "category": "lash",
+    "link": "7l1xxmNJPuFQ",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "16",
+    "name": "INGEbrows Spoolie",
+    "price": "15.10",
+    "imageCard": "/product/product-6.webp",
+    "image": "/product/product-6.webp",
+    "category": "lash",
+    "link": "rDfFnygFrkpT",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "17",
+    "name": "INGEBROWS TAS",
+    "price": "12.50",
+    "imageCard": "/product/product-8.webp",
+    "image": "/product/product-8.webp",
+    "category": "other",
+    "link": "KyYPu5zkJW69",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "18",
+    "name": "WENKBRAUW SCHAARTJE",
+    "price": "37.75",
+    "imageCard": "/product/product-9.webp",
+    "image": "/product/product-9.webp",
+    "category": "other",
+    "link": "C3LtKLAsrCL7",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "19",
+    "name": "PINCET (TWEEZER)",
+    "price": "29.95",
+    "imageCard": "/product/product-7.webp",
+    "image": "/product/product-7.webp",
+    "category": "other",
+    "link": "gTuECIzz2BcM",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "20",
+    "name": "INGEBROWS TAS",
+    "price": "12.50",
+    "imageCard": "/product/product-8.webp",
+    "image": "/product/product-8.webp",
+    "category": "other",
+    "link": "hH5mDZAz9uXp",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  },
+  {
+    "id": "21",
+    "name": "WENKBRAUW SCHAARTJE",
+    "price": "37.75",
+    "imageCard": "/product/product-9.webp",
+    "image": "/product/product-9.webp",
+    "category": "other",
+    "link": "dxR5wWwywGrp",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "reviews": "4.1",
+    "volume" : "",
+    "rituals": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS:\ncucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageSecondBlock": "/product/rituals-image-2.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageSecondBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "ingredients": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleSecondBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textSecondBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: honey",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageSecondBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlock": "/product/rituals-image-2.webp",
+      "imageSecondBlockMob": "/product/rituals-image-1-mob.webp",
+      "imageFirstBlockMob": "/product/rituals-image-2-mob.webp"
+    },
+    "howToUse": {
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "titleFirstBlock": "SPOTLIGHT ON INGREDIENTS: cucumbers oil",
+      "textFirstBlock": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "imageFirstBlock": "/product/rituals-image-1.webp",
+      "imageFirstBlockMob": "/product/rituals-image-1-mob.webp"
+    }
+  }
+]

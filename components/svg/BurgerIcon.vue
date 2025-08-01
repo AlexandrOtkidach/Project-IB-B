@@ -1,0 +1,8 @@
+<template>
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+        <circle cx="3.5" cy="3.5" r="3.5" fill="#e8132d"/>
+        <circle cx="3.5" cy="16.5" r="3.5" fill="#e8132d"/>
+        <circle cx="16.5" cy="3.5" r="3.5" fill="#e8132d"/>
+        <circle cx="16.5" cy="16.5" r="3.5" fill="#e8132d"/>
+    </svg>
+</template>

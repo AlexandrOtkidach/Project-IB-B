@@ -1,0 +1,223 @@
+.slide-fade-enter-active {
+  transition: all 0.4s linear;
+}
+.slide-fade-leave-active{
+  transition: all 0.4s ease-in;
+}
+.slide-fade-enter-from,
+.slide-fade-leave-to{
+  opacity: 0;
+}
+.information-tabs {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    padding: 70px 0;
+}
+
+.information-tabs>* {
+    font-size: 25px;
+    text-transform: uppercase;
+    font-family: 'Figtree', sans-serif;
+    color: #e8132d;
+    transition: all 0.4s;
+    min-width: 234px;
+    text-align: center;
+    padding: 14px 0;
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+
+.information-tabs>.active {
+    background: #e8132d;
+    color: #ffefef;
+}
+
+.information-tabs>div:hover {
+    border: 1px solid #e8132d;
+}
+
+.rituals-block,
+.ingredients-block,
+.how-to-use-block{
+    color: #e8132d;
+}
+
+.rituals-block p,
+.ingredients-block p,
+.how-to-use-block p{
+    font-family: 'Figtree', sans-serif;
+    font-size: 25px;
+    white-space: break-spaces;
+}
+
+.rituals-block>p,
+.ingredients-block>p,
+.how-to-use-block>p{
+    max-width: 745px;
+    margin: auto;
+}
+
+.rituals-first-block,
+.ingredients-first-block{
+    display: flex;
+    justify-content: space-between;
+    padding: 140px 0 200px;
+    align-items: center;
+}
+.how-to-use-first-block{
+    display: flex;
+    justify-content: space-between;
+    padding: 140px 0 0;
+    align-items: center;
+}
+
+.rituals-first-images,
+.ingredients-first-images,
+.how-to-use-first-images{
+    max-width: 41%;
+    width: 100%;
+}
+
+.rituals-first-content,
+.ingredients-first-content,
+.how-to-use-first-content{
+    max-width: 50%;
+}
+
+.rituals-block h3,
+.ingredients-block h3,
+.how-to-use-block h3{
+    font-size: 50px;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    white-space: break-spaces;
+}
+
+.rituals-second-block,
+.ingredients-second-block{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.rituals-second-images,
+.ingredients-second-images{
+    max-width: 41%;
+    width: 100%;
+}
+
+.rituals-second-content,
+.ingredients-second-content{
+    max-width: 41%;
+    width: 100%;
+}
+
+.information-block{
+    padding-bottom: 140px;
+}
+@media(max-width: 1640px){
+.information-tabs>* {
+    font-size: 22px;
+    min-width: 220px;
+    padding: 10px 0;
+}
+
+.information-tabs {
+    gap: 25px;
+    padding: 55px 0;
+}
+
+.rituals-block p, .ingredients-block p, .how-to-use-block p {
+    font-size: 20px;
+}
+
+.rituals-block>p, .ingredients-block>p, .how-to-use-block>p {
+    max-width: 600px;
+}
+
+.rituals-block h3, .ingredients-block h3, .how-to-use-block h3 {
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+.how-to-use-first-block {
+    padding-top: 90px;
+}
+
+.information-block {
+    padding-bottom: 100px;
+}
+
+.rituals-first-block, .ingredients-first-block {
+    padding: 90px 0 140px;
+}
+}
+@media(max-width:1240px){
+.information-tabs>* {
+    font-size: 18px;
+    min-width: 190px;
+}
+
+.rituals-block p, .ingredients-block p, .how-to-use-block p {
+    font-size: 16px;
+}
+
+.rituals-block>p, .ingredients-block>p, .how-to-use-block>p {
+    max-width: 470px;
+}
+
+.rituals-block h3, .ingredients-block h3, .how-to-use-block h3 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+}
+@media(max-width:768px){
+.information-tabs>* {
+    min-width: 110px;
+    font-size: 12px;
+}
+
+.information-tabs {
+    gap: 0;
+}
+
+.rituals-first-block, .ingredients-first-block {
+    flex-direction: column;
+    gap: 40px;
+    padding: 100px 0;
+}
+
+.rituals-second-block, .ingredients-second-block {
+    flex-direction: column;
+    gap: 40px;
+}
+
+.rituals-first-images, .ingredients-first-images, .how-to-use-first-images {
+    max-width: 100%;
+    order: -1;
+}
+
+.rituals-first-content, .ingredients-first-content, .how-to-use-first-content {
+    max-width: 100%;
+}
+
+.rituals-second-content, .ingredients-second-content {
+    max-width: 100%;
+}
+
+.rituals-second-images, .ingredients-second-images {
+    max-width: 100%;
+    order: -1;
+}
+
+.information-block {
+    padding-bottom: 40px;
+}
+
+.how-to-use-first-block {
+    flex-direction: column;
+    gap: 40px;
+    padding-top: 100px;
+}
+}

@@ -1,0 +1,42 @@
+.slide-fade-enter-active {
+  transition: all 0.4s linear;
+}
+.slide-fade-leave-active {
+  transition: all 0.4s ease-in;
+}
+.slide-fade-enter-from,
+.slide-fade-leave-to {
+  opacity: 0;
+}
+.header-mobile-nav {
+  padding: 20px 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-family: 'Fjalla One', serif;
+  font-weight: 400;
+  color: #E8132D;
+}
+
+.nav-block {
+  color: #E8132D;
+}
+
+.header-mobile-nav svg {
+  width: 20px;
+  height: 20px;
+}
+
+.nav-block {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: calc(100% - 56px);
+  font-size: 45px;
+  font-family: 'Fjalla One', serif;
+}

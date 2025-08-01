@@ -1,0 +1,20 @@
+deployment:
+  namespace: frontend-demo # DO NOT TOUCH
+
+container:
+  image:
+    repository: 458897176121.dkr.ecr.us-east-2.amazonaws.com/frontend/demo/ibb
+    tag: ""
+
+ingress:
+  host: ibb.info
+
+env:
+  apiUrl: https://dev-backend-ingebrows.x-tribal.com/
+  wsUrl: https://demo-backend-haartheater.x-tribal.com/socket/sock-js
+
+resources:
+  minMemory: 50Mi
+  minCPU: 0.05
+  maxMemory: 300Mi
+  maxCPU: 0.5

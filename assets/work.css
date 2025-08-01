@@ -1,0 +1,153 @@
+.work-together-block {
+  background: #ffefef;
+  color: #e8132d;
+  padding: 60px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.work-footer-block {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 30px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.work-nav-block {
+  font-size: 18px;
+  display: flex;
+  gap: 15px;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.work-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title-work {
+  font-size: 200px;
+  font-weight: 300;
+  letter-spacing: 2px;
+  position: relative;
+  cursor: pointer;
+  line-height: 1.1;
+  margin-bottom: 40px;
+  margin-top: 60px;
+  font-family: 'Fjalla One', serif;
+}
+
+p.text-work {
+  font-size: 30px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.title-work:after {
+  position: absolute;
+  content: '';
+  width: 0%;
+  height: 4px;
+  background: #e8132d;
+  transition: all 0.4s;
+  display: block;
+  bottom: 0;
+  left: 0;
+  transform-origin: center;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.title-work:hover:after {
+  width: 100%;
+}
+
+.work-nav-block a {
+  position: relative;
+  cursor: pointer;
+}
+
+.work-nav-block a:after {
+  position: absolute;
+  content: '';
+  width: 0%;
+  height: 2px;
+  background: #e8132d;
+  transition: all 0.4s;
+  display: block;
+  bottom: 0;
+  left: 0;
+  transform-origin: center;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.work-nav-block a:hover:after {
+  width: 100%;
+}
+@media (max-width: 1640px) {
+  .title-work {
+    font-size: 110px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+  }
+  .work-content img {
+    max-width: 90px;
+  }
+  .work-together-block {
+    padding: 40px;
+  }
+  .work-nav-block {
+    font-size: 16px;
+    gap: 25px;
+    letter-spacing: 0;
+  }
+
+  .work-footer-block {
+    font-size: 28px;
+  }
+}
+@media (max-width: 1240px) {
+  .work-together-block {
+    padding: 20px;
+  }
+
+  .work-footer-block {
+    font-size: 24px;
+  }
+
+  .title-work {
+    font-size: 80px;
+  }
+
+  .work-content img {
+    max-width: 100px;
+  }
+
+  p.text-work {
+    font-size: 24px;
+  }
+}
+@media (max-width: 1072px) {
+  .title-work {
+    font-size: 55px;
+  }
+}
+@media (max-width: 768px) {
+  .work-nav-block {
+    display: none;
+  }
+
+  .work-footer-block {
+    font-size: 19px;
+  }
+
+  a.title-work {
+    text-align: center;
+  }
+}

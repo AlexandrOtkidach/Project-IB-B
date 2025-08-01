@@ -1,0 +1,49 @@
+.slide-fade-enter-active {
+  transition: all 0.4s linear;
+}
+.slide-fade-leave-active{
+  transition: all 0.4s ease-in;
+}
+.slide-fade-enter-from,
+.slide-fade-leave-to{
+  opacity: 0;
+}
+.marketplace-list-blocks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    padding-bottom: 140px;
+    transition: all 0.2s;
+}
+
+.marketplace-list-block {
+    max-width: calc(25% - 45px);
+}
+.learn-more-button {
+    min-width: 333px;
+    width: fit-content;
+    display: block;
+    text-align: center;
+    padding: 14px 34px;
+    font-size: 30px;
+    font-family: 'Figtree', sans-serif;
+    background: #e8132d;
+    color: #ffefef;
+    margin: auto;
+}
+.not-found {
+    font-size: 32px;
+    color: #e8132d;
+    padding: 100px 15px;
+    width: 100%;
+    text-align: center;
+}
+@media(max-width:768px){
+.marketplace-list-block{
+  max-width: calc(50% - 11px);
+}
+.marketplace-list-blocks{
+  column-gap: 22px;
+  row-gap: 22px;
+}
+}

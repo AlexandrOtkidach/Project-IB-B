@@ -1,0 +1,39 @@
+.button-route-style.red-button {
+  background: #e8132d;
+  color: #ffefef;
+}
+
+.button-route-style {
+  min-width: 333px;
+  width: fit-content;
+  display: block;
+  text-align: center;
+  padding: 14px 34px;
+  font-size: 30px;
+  font-family: 'Figtree', sans-serif;
+}
+.button-route-style.white-button {
+  background: #ffefef;
+  color: #e8132d;
+}
+@media (max-width: 1640px) {
+  .button-route-style {
+    font-size: 22px;
+    min-width: 280px;
+    padding: 10px 28px;
+  }
+}
+@media (max-width: 1240px) {
+  .button-route-style {
+    font-size: 18px;
+    min-width: 260px;
+    padding: 8px 20px;
+  }
+}
+@media (max-width: 768px) {
+  .button-route-style {
+    margin: 0 auto;
+    font-size: 15px;
+    min-width: 165px;
+  }
+}

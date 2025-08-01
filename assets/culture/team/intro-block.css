@@ -1,0 +1,152 @@
+.team-title-block {
+    height: 75vh;
+    color: #e8132d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.team-title-block h2 {
+    font-size: 150px;
+    line-height: 1;
+    margin-bottom: 40px;
+}
+
+.team-title-block h2 span {
+    font-size: 130px;
+    font-style: italic;
+    font-family: 'Figtree', sans-serif;
+    font-weight: 500;
+}
+
+.team-title-block p {
+    font-size: 30px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.team-contact-blocks {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.team-contact-block {
+    max-width: 28%;
+    position: relative;
+}
+
+.team-contact-block img {
+    width: 100%;
+    filter: brightness(0.7);
+}
+
+.team-contact-content {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    color: #ffefef;
+    flex-direction: column;
+    padding-bottom: 80px;
+}
+
+.team-contact-content h4 {
+    font-size: 70px;
+}
+
+.team-contact-content a {
+    font-size: 25px;
+    position: relative;
+}
+
+.team-contact-content a:after {
+    position: absolute;
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #ffefef;
+    transition: all 0.4s;
+    display: block;
+    bottom: -4px;
+    left: 0;
+    transform-origin: center;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.team-contact-content a:hover:after{
+    width:100%;
+}
+@media(max-width:1640px){
+.team-title-block h2 {
+    font-size: 100px;
+    margin-bottom: 25px;
+}
+
+.team-title-block h2 span {
+    font-size: 85px;
+}
+
+.team-title-block p {
+    font-size: 22px;
+}
+
+.team-title-block {
+    height: 75vh;
+}
+
+.team-contact-content h4 {
+    font-size: 50px;
+}
+
+.team-contact-content a {
+    font-size: 20px;
+}
+}
+@media(max-width:768px){
+.team-contact-blocks {
+    flex-direction: column;
+    gap: 30px;
+    padding-top: 105px;
+}
+
+.team-contact-block {
+    max-width: 100%;
+    padding: 0 20px;
+}
+
+.team-contact-content {
+    padding-bottom: 35px;
+}
+
+.team-contact-content a {
+    font-size: 16px;
+}
+
+.team-contact-content a:after {
+    width: 100%;
+}
+
+.team-title-block {
+    height: 100vh;
+    position: relative;
+}
+
+.team-title-block h2 {
+    text-align: center;
+    max-width: 200px;
+    line-height: 1.2;
+}
+
+.team-title-block h2 span {
+    line-height: 1;
+    display: block;
+}
+
+.team-title-block p {
+    position: absolute;
+    bottom: 30px;
+    font-size: 16px;
+}
+}

@@ -1,0 +1,75 @@
+.cards-block {
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.card-block {
+    max-width: 32%;
+}
+
+.card-block img {
+    width: 100%;
+}
+
+.card-block a {
+    color: #e8132d;
+    font-size: 25px;
+    display: block;
+    text-transform: uppercase;
+    font-weight: 600;
+    position: relative;
+    margin: 40px auto 100px;
+    width: fit-content;
+}
+
+.card-block a:after{
+    position: absolute;
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #e8132d;
+    transition: all 0.4s;
+    display: block;
+    bottom: -4px;
+    left: 0;
+    transform-origin: center;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.card-block a:hover:after{
+    width:100%;
+}
+@media(max-width:1640px){
+    .card-block a {
+        font-size: 23px;
+        margin: 20px auto 70px;
+    }
+}
+@media(max-width:1240px){
+    .card-block a {
+        font-size: 20px;
+        margin: 20px auto 90px;
+    }
+}
+@media(max-width:768px){
+.cards-block {
+    flex-direction: column;
+    padding-top: 130px;
+    gap: 10px;
+}
+
+.card-block {
+    max-width: 100%;
+}
+
+.card-block a {
+    font-size: 18px;
+    margin: 35px auto 60px;
+}
+
+.card-block a:after {
+    width: 100%;
+}
+}
